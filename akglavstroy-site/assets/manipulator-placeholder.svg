@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="t d">
+<title id="t">Манипулятор — временная иллюстрация</title><desc id="d">Схематичная линейная иллюстрация грузовика с краном-манипулятором.</desc>
+<rect width="900" height="600" fill="#dfd0c0"/><path d="M0 438H900" stroke="#b89f89" stroke-width="2"/><path d="M35 496H865" stroke="#c0a993" stroke-width="1"/>
+<g fill="none" stroke="#7c6756" stroke-width="7" stroke-linejoin="miter">
+<path d="M126 362H260L296 266H414L459 350H727L775 382H812V441H116V395Z"/>
+<path d="M296 266L316 188H402L428 266"/><path d="M316 188L346 164H399L402 188"/><path d="M480 348V255H548V348"/>
+<path d="M510 255L565 140L599 158L556 265"/><path d="M565 140L678 56L705 79L599 158"/><path d="M678 56L704 29"/>
+<path d="M117 407H815"/><path d="M119 440L109 467H170L183 440M724 440L738 467H799L787 440"/>
+</g>
+<g fill="#a6532f"><circle cx="235" cy="438" r="48"/><circle cx="687" cy="438" r="48"/></g><g fill="#dfd0c0" stroke="#7c6756" stroke-width="7"><circle cx="235" cy="438" r="22"/><circle cx="687" cy="438" r="22"/></g>
+<text x="45" y="548" fill="#705b4b" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">ФОТО МАНИПУЛЯТОРА ИЗ ГАЛЕРЕИ 2ГИС</text>
+</svg>

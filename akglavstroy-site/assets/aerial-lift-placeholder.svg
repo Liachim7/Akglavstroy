@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="t d">
+<title id="t">Автовышка — временная иллюстрация</title><desc id="d">Схематичная линейная иллюстрация грузовика с телескопической автовышкой.</desc>
+<rect width="900" height="600" fill="#dfd0c0"/><path d="M0 438H900" stroke="#b89f89" stroke-width="2"/><path d="M35 496H865" stroke="#c0a993" stroke-width="1"/>
+<g fill="none" stroke="#7c6756" stroke-width="7" stroke-linejoin="miter">
+<path d="M120 365H253L293 270H402L453 353H740L786 385H818V440H110V397Z"/><path d="M293 270L311 195H390L414 270"/><path d="M311 195L342 171H389L390 195"/>
+<path d="M486 352L529 286L592 194L662 90L692 108L625 219L559 307"/><path d="M662 90L742 40L762 62L692 108"/>
+<path d="M742 40H812V83H768V69"/><path d="M521 288L496 326M565 304L602 328"/><path d="M110 407H820"/><path d="M111 440L101 467H161L177 440M732 440L746 467H806L793 440"/>
+</g>
+<g fill="#a6532f"><circle cx="226" cy="438" r="48"/><circle cx="695" cy="438" r="48"/></g><g fill="#dfd0c0" stroke="#7c6756" stroke-width="7"><circle cx="226" cy="438" r="22"/><circle cx="695" cy="438" r="22"/></g>
+<text x="45" y="548" fill="#705b4b" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">ФОТО АВТОВЫШКИ ИЗ ГАЛЕРЕИ 2ГИС</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+<title id="t">Иллюстрация спецтехники</title><desc id="d">Нейтральная линейная иллюстрация грузового манипулятора как временная заглушка до добавления фотографии компании.</desc>
+<rect width="1200" height="800" fill="#d9cabb"/>
+<path d="M0 556H1200" stroke="#b79e88" stroke-width="2"/><path d="M0 613H1200" stroke="#c5af9c" stroke-width="1"/>
+<path d="M75 542L250 416H407L525 470H1045" fill="none" stroke="#b99c84" stroke-width="3" opacity=".55"/>
+<g fill="none" stroke="#786453" stroke-width="8" stroke-linejoin="miter" stroke-linecap="square">
+  <path d="M176 483H270L314 382H431L495 461H877L940 483H1051V550H166V507Z"/>
+  <path d="M270 382L286 295H428L475 382"/>
+  <path d="M286 295L331 262H411L428 295"/>
+  <path d="M322 262V227H402V262"/>
+  <path d="M520 459L520 340L600 340L600 459"/>
+  <path d="M560 340L644 200L692 218L623 350"/>
+  <path d="M644 200L769 90L803 116L692 218"/>
+  <path d="M769 90L799 42"/>
+  <path d="M799 42L835 48L839 78L810 81Z"/>
+  <path d="M176 507H1051"/>
+  <path d="M480 460H885"/>
+  <path d="M936 484L994 484"/>
+  <path d="M180 550L166 575H223L235 550M916 550L928 575H987L973 550"/>
+</g>
+<g fill="#a6532f" stroke="#a6532f"><circle cx="258" cy="553" r="58"/><circle cx="835" cy="553" r="58"/></g>
+<g fill="#d9cabb" stroke="#786453" stroke-width="8"><circle cx="258" cy="553" r="27"/><circle cx="835" cy="553" r="27"/></g>
+<path d="M0 702H1200" stroke="#b79e88" stroke-width="2"/>
+<text x="70" y="755" fill="#6f5c4d" font-family="Arial,sans-serif" font-size="23" letter-spacing="6">ВРЕМЕННАЯ ИЛЛЮСТРАЦИЯ · ЗАМЕНИТЬ ФОТО ИЗ 2ГИС</text>
+</svg>
